@@ -1,5 +1,5 @@
 # Summative-1-Portfolio-of-Evidence
- Assessment
+ Assessment :
  This task was really helpful in showing how a complete website is built using both HTML and CSS. At the beginning, it looked like a lot of code, but as I went through it, I started to understand how each section works together to create a full webpage.
 
 The HTML part taught me how to structure a website properly using elements like headers, navigation bars, product sections, and footers. It helped me see how important it is to organise content clearly so that users can easily move around the site.
